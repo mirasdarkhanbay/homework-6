@@ -1,0 +1,161 @@
+/* === BASE === */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* === HEADER === */
+header {
+  background: #0d2137;
+  color: white;
+}
+
+header h1 {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 700;
+}
+
+header p {
+  color: #7ecbd4;
+}
+
+/* === NAVBAR === */
+#main-nav {
+  background: #1a3a5c;
+}
+
+#main-nav .nav-link {
+  color: #7ecbd4;
+  min-height: 44px;
+  line-height: 44px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+#main-nav .nav-link:hover {
+  color: white;
+}
+
+#main-nav .navbar-brand {
+  color: white;
+  font-weight: 700;
+}
+
+/* === TYPOGRAPHY === */
+h2 {
+  color: #0d2137;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-weight: 700;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  color: #1a3a5c;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: #3498db;
+}
+
+/* === ABOUT PHOTO === */
+img.photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* === SKILLS === */
+.skill-item {
+  background: #f0f7ff;
+  border: 1px solid #c8e0f4;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  color: #1a3a5c;
+  height: 100%;
+}
+
+/* === HOBBIES CARDS — кастомные цвета поверх Bootstrap .card === */
+.card {
+  border-color: #e0e0e0;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+
+.card-title {
+  color: #0d2137;
+}
+
+.card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* === TABLE === */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+caption {
+  font-style: italic;
+  color: #555;
+}
+
+table thead th {
+  background: #0d2137 !important;
+  color: white !important;
+}
+
+table tbody th {
+  background: #e8f4fb;
+}
+
+/* CONTACT FORM
+   Real-time visual feedback via CSS pseudo-classes, plus a class-based
+   fallback (.is-invalid) so JS-driven validation renders consistently
+   even before the user has focused/blurred a field. */
+
+#contact-form .form-control:not(:focus):invalid,
+#contact-form .form-control.is-invalid {
+  border-color: #EF4444;
+}
+
+#contact-form .form-control:valid {
+  border-color: #16A34A;
+}
+
+#contact-form .form-text {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+#contact-form .error-message {
+  display: block;
+  color: #EF4444;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+#contact-form .btn:disabled {
+  opacity: 0.75;
+  cursor: progress;
+}
+
+/* === FOOTER === */
+footer {
+  background: #0d2137;
+  color: #aaa;
+  font-size: 0.9rem;
+}
